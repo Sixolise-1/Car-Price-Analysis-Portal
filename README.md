@@ -25,5 +25,5 @@ The Auto Analytics Portal is a multi-page web application that provides insights
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/AutoAnalyticsPortal.git
+git clone https://github.com/Sixolise-1/Car-Price-Analysis-Portal.git
 cd AutoAnalyticsPortal
